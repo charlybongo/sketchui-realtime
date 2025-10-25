@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SketchUI Realtime</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="shell">
+    <aside class="side">
+      <h1>SketchUI</h1>
+      <p class="muted">Type what you want to build; watch the prototype update live.</p>
+      <textarea id="prompt" rows="7" placeholder="e.g., Mobile app to browse, co‑own, and track property values with real‑time updates"></textarea>
+      <div class="row">
+        <button id="go">Generate</button>
+        <button id="stop" class="ghost">Stop</button>
+      </div>
+      <details>
+        <summary>Tips</summary>
+        <ul class="muted">
+          <li>Describe target user, core tasks, and 1–2 screens.</li>
+          <li>Ask for data tables, forms, or filters when helpful.</li>
+          <li>Say “dark mode” or “design tokens” if you care about style.</li>
+        </ul>
+      </details>
+      <footer>
+        <span class="muted">No key? You're seeing demo streaming.</span>
+      </footer>
+    </aside>
+    <main class="main">
+      <div class="bar"><span>Live Preview</span><span id="status" class="muted">idle</span></div>
+      <iframe id="preview" title="preview"></iframe>
+    </main>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>
